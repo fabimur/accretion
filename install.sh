@@ -21,6 +21,10 @@ usage() {
 }
 
 put() { # put <source> <destination>
+  if [[ "$1" -ef "$2" ]]; then
+    echo "  linked  $2"
+    return
+  fi
   mkdir -p "$(dirname "$2")"
   if [[ -e "$2" ]] && ! cmp -s "$1" "$2"; then
     cp -p "$2" "$2.bak-$stamp"
