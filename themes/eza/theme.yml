@@ -1,0 +1,97 @@
+# Accretion for eza
+# Peach is reserved for UI; lavender for numbers; muted grays for metadata.
+
+colourful: true
+
+filekinds:
+  normal: {foreground: "#DBD7D2", is_bold: false}
+  directory: {foreground: "#9CC0F0", is_bold: true}
+  symlink: {foreground: "#90D9CD", is_bold: false}
+  pipe: {foreground: "#F3DC8A", is_bold: false}
+  block_device: {foreground: "#F3DC8A", is_bold: true}
+  char_device: {foreground: "#F3DC8A", is_bold: true}
+  socket: {foreground: "#F3A8C0", is_bold: true}
+  special: {foreground: "#F3DC8A", is_bold: false}
+  executable: {foreground: "#A8DE9C", is_bold: true}
+  mount_point: {foreground: "#9CC0F0", is_bold: true, is_underline: true}
+
+perms:
+  user_read: {foreground: "#86848A", is_bold: false}
+  user_write: {foreground: "#86848A", is_bold: false}
+  user_execute_file: {foreground: "#86848A", is_bold: false}
+  user_execute_other: {foreground: "#86848A", is_bold: false}
+  group_read: {foreground: "#86848A", is_bold: false}
+  group_write: {foreground: "#86848A", is_bold: false}
+  group_execute: {foreground: "#86848A", is_bold: false}
+  other_read: {foreground: "#86848A", is_bold: false}
+  other_write: {foreground: "#86848A", is_bold: false}
+  other_execute: {foreground: "#86848A", is_bold: false}
+  special_user_file: {foreground: "#F3DC8A", is_bold: false}
+  special_other: {foreground: "#F3DC8A", is_bold: false}
+  attribute: {foreground: "#86848A", is_bold: false}
+
+size:
+  major: {foreground: "#BBA7F2", is_bold: false}
+  minor: {foreground: "#BBA7F2", is_bold: false}
+  number_byte: {foreground: "#BBA7F2", is_bold: false}
+  number_kilo: {foreground: "#BBA7F2", is_bold: false}
+  number_mega: {foreground: "#BBA7F2", is_bold: false}
+  number_giga: {foreground: "#BBA7F2", is_bold: false}
+  number_huge: {foreground: "#BBA7F2", is_bold: false}
+  unit_byte: {foreground: "#86848A", is_bold: false}
+  unit_kilo: {foreground: "#86848A", is_bold: false}
+  unit_mega: {foreground: "#86848A", is_bold: false}
+  unit_giga: {foreground: "#86848A", is_bold: false}
+  unit_huge: {foreground: "#86848A", is_bold: false}
+
+users:
+  user_you: {foreground: "#A8A5AA", is_bold: false}
+  user_root: {foreground: "#EF796E", is_bold: false}
+  user_other: {foreground: "#86848A", is_bold: false}
+  group_yours: {foreground: "#A8A5AA", is_bold: false}
+  group_other: {foreground: "#86848A", is_bold: false}
+  group_root: {foreground: "#EF796E", is_bold: false}
+
+links:
+  normal: {foreground: "#86848A", is_bold: false}
+  multi_link_file: {foreground: "#90D9CD", is_bold: false}
+
+git:
+  new: {foreground: "#90D9CD", is_bold: false}
+  modified: {foreground: "#F3DC8A", is_bold: false}
+  deleted: {foreground: "#EF796E", is_bold: false}
+  renamed: {foreground: "#BBA7F2", is_bold: false}
+  typechange: {foreground: "#BBA7F2", is_bold: false}
+  ignored: {foreground: "#555357", is_bold: false}
+  conflicted: {foreground: "#EF796E", is_bold: true}
+
+git_repo:
+  branch_main: {foreground: "#BBA7F2", is_bold: false}
+  branch_other: {foreground: "#BBA7F2", is_bold: false}
+  git_clean: {foreground: "#A8DE9C", is_bold: false}
+  git_dirty: {foreground: "#F3DC8A", is_bold: false}
+
+file_type:
+  image: {foreground: "#F3A8C0", is_bold: false}
+  video: {foreground: "#BBA7F2", is_bold: false}
+  music: {foreground: "#C0D9F8", is_bold: false}
+  lossless: {foreground: "#C0D9F8", is_bold: false}
+  crypto: {foreground: "#A8DE9C", is_bold: false}
+  document: {foreground: "#DBD7D2", is_bold: false}
+  compressed: {foreground: "#F3DC8A", is_bold: false}
+  temp: {foreground: "#555357", is_bold: false}
+  compiled: {foreground: "#86848A", is_bold: false}
+  build: {foreground: "#F3DC8A", is_underline: true}
+  source: {foreground: "#DBD7D2", is_bold: false}
+
+punctuation: {foreground: "#555357", is_bold: false}
+date: {foreground: "#A8A5AA", is_bold: false}
+inode: {foreground: "#86848A", is_bold: false}
+blocks: {foreground: "#86848A", is_bold: false}
+header: {foreground: "#F3EEE7", is_underline: true}
+octal: {foreground: "#BBA7F2", is_bold: false}
+flags: {foreground: "#86848A", is_bold: false}
+symlink_path: {foreground: "#90D9CD", is_bold: false}
+control_char: {foreground: "#EF796E", is_bold: false}
+broken_symlink: {foreground: "#EF796E", is_bold: false}
+broken_path_overlay: {is_underline: true}

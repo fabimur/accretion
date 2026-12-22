@@ -1,0 +1,34 @@
+# Example: Accretion on top of Catppuccin for tmux (https://github.com/catppuccin/tmux).
+# Adjust the plugin path if you installed it somewhere else.
+
+set -g default-terminal "tmux-256color"
+set -ga terminal-overrides ",*:Tc"
+
+# No bar color of its own, so the terminal's transparency shows through.
+set -g @catppuccin_status_background "none"
+set -g @catppuccin_window_text " #W"
+set -g @catppuccin_window_current_text " #W"
+
+# Load the palette before the plugin: Catppuccin keeps values already set.
+source-file ~/.config/tmux/accretion.conf
+set -g @catppuccin_flavor "mocha"
+
+# Rounded pills. Catppuccin's own "rounded" style needs a solid bar color, so
+# each cap is drawn here in the color of its pill.
+set -g @catppuccin_window_status_style "custom"
+set -g @catppuccin_window_left_separator "#[fg=#{@catppuccin_window_number_color},bg=default]#[fg=#{@thm_crust},bg=#{@catppuccin_window_number_color}]"
+set -g @catppuccin_window_middle_separator " "
+set -g @catppuccin_window_right_separator "#[fg=#{@catppuccin_window_text_color},bg=default]#[none]"
+set -g @catppuccin_window_current_left_separator "#[fg=#{@catppuccin_window_current_number_color},bg=default]#[fg=#{@thm_crust},bg=#{@catppuccin_window_current_number_color}]"
+set -g @catppuccin_window_current_middle_separator " "
+set -g @catppuccin_window_current_right_separator "#[fg=#{@catppuccin_window_current_text_color},bg=default]#[none]"
+run-shell "~/.config/tmux/plugins/catppuccin/tmux/catppuccin.tmux"
+
+# The pills already mark the current window, so drop any extra text style.
+setw -g window-status-current-style "none"
+
+set -g status-position bottom
+set -g base-index 1
+set -g status-left-length 100
+set -g status-left "#[fg=#{@thm_peach},bg=default]#[fg=#{@thm_crust},bg=#{@thm_peach}] #[fg=#{@thm_fg},bg=#{@thm_surface_0}] #S#[fg=#{@thm_surface_0},bg=default]#[default] "
+set -g status-right ""

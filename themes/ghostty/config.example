@@ -1,0 +1,20 @@
+# Example Ghostty config built around the Accretion theme.
+# Copy what you like into ~/.config/ghostty/config.ghostty
+
+# Colors, background (#0F0F10) and transparency (0.95) all come from the theme.
+theme = accretion
+
+font-family = JetBrainsMono Nerd Font
+font-size = 14
+
+# A borderless window: no titlebar, but the frame and rounded corners stay.
+macos-titlebar-style = hidden
+window-padding-balance = equal
+
+cursor-style = bar
+mouse-hide-while-typing = true
+
+# Optional: rounded corners for the quick terminal, which Ghostty draws square.
+# Copy shaders/rounded-corners.glsl to ~/.config/ghostty/shaders/ first.
+# custom-shader = shaders/rounded-corners.glsl
+# custom-shader-animation = false

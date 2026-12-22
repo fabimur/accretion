@@ -1,0 +1,233 @@
+/* Accretion
+   Blacks that melt into the void, warm whites like the disk core, and
+   accretion peach as the single UI accent. Pastels are kept for content
+   (syntax, tags, callouts). */
+
+.theme-dark {
+  /* Base: void → core */
+  --hz-bg0: #0a0a0b;   /* window chrome, ribbon, title bar, status bar */
+  --hz-bg1: #121212;   /* note area */
+  --hz-bg2: #19191a;   /* sidebars, tab bar, menus */
+  --hz-bg3: #222122;   /* cards, code, callouts, inputs, current line */
+  --hz-bg4: #2d2c2d;   /* borders, selection */
+  --hz-bg5: #555357;   /* line numbers, faint UI */
+  --hz-border: #2d2c2d;
+  --hz-border-strong: #3a393b;
+  --hz-hover: rgba(243, 238, 231, 0.05);
+  --hz-active: rgba(243, 238, 231, 0.08);
+
+  --hz-muted: #86848a; /* comments */
+  --hz-dim: #a8a5aa;   /* punctuation, secondary text */
+  --hz-fg: #dbd7d2;    /* text */
+  --hz-fg2: #f3eee7;   /* active text, headings */
+
+  /* Accents */
+  --hz-peach: #f6bf72;
+  --hz-peach-hover: #f9d49b;
+  --hz-pink: #f3a8c0;
+  --hz-blue: #9cc0f0;
+  --hz-green: #a8de9c;
+  --hz-yellow: #f3dc8a;
+  --hz-lavender: #bba7f2;
+  --hz-teal: #90d9cd;
+  --hz-coral: #ef796e;
+
+  /* Obsidian named colors (used by callouts, graph, plugins) */
+  --color-red: var(--hz-coral);         --color-red-rgb: 239, 121, 110;
+  --color-orange: var(--hz-peach);      --color-orange-rgb: 246, 191, 114;
+  --color-yellow: var(--hz-yellow);     --color-yellow-rgb: 243, 220, 138;
+  --color-green: var(--hz-green);       --color-green-rgb: 168, 222, 156;
+  --color-cyan: var(--hz-teal);         --color-cyan-rgb: 144, 217, 205;
+  --color-blue: var(--hz-blue);         --color-blue-rgb: 156, 192, 240;
+  --color-purple: var(--hz-lavender);   --color-purple-rgb: 187, 167, 242;
+  --color-pink: var(--hz-pink);         --color-pink-rgb: 243, 168, 192;
+
+  /* Accent: fixed peach (ignores the Accent color slider on purpose) */
+  --color-accent: var(--hz-peach);
+  --color-accent-1: var(--hz-peach-hover);
+  --color-accent-2: #fbe4c0;
+  --text-accent: var(--hz-peach);
+  --text-accent-hover: var(--hz-peach-hover);
+  --interactive-accent: var(--hz-peach);
+  --interactive-accent-hover: var(--hz-peach-hover);
+  --text-on-accent: #121212;
+  --text-on-accent-inverted: #121212;
+  --caret-color: var(--hz-peach);
+
+  /* Surfaces */
+  --background-primary: var(--hz-bg1);
+  --background-primary-alt: var(--hz-bg3);
+  --background-secondary: var(--hz-bg2);
+  --background-secondary-alt: var(--hz-bg0);
+  --background-modifier-border: var(--hz-border);
+  --background-modifier-border-hover: var(--hz-border-strong);
+  --background-modifier-border-focus: var(--hz-border-strong);
+  --background-modifier-hover: var(--hz-hover);
+  --background-modifier-active-hover: var(--hz-active);
+  --background-modifier-form-field: var(--hz-bg3);
+  --background-modifier-cover: rgba(10, 10, 11, 0.8);
+  --background-modifier-error: var(--hz-coral);
+  --background-modifier-success: var(--hz-green);
+  --divider-color: var(--hz-border);
+
+  --titlebar-background: var(--hz-bg0);
+  --titlebar-background-focused: var(--hz-bg0);
+  --ribbon-background: var(--hz-bg0);
+  --ribbon-background-collapsed: var(--hz-bg0);
+  --tab-container-background: var(--hz-bg0);
+  --tab-background-active: var(--hz-bg1);
+  --tab-text-color: var(--hz-muted);
+  --tab-text-color-active: var(--hz-fg2);
+  --tab-text-color-focused-active: var(--hz-fg2);
+  --tab-outline-color: var(--hz-border);
+  --status-bar-background: var(--hz-bg0);
+  --status-bar-border-color: var(--hz-border);
+  --status-bar-text-color: var(--hz-muted);
+  --modal-background: var(--hz-bg2);
+  --modal-border-color: var(--hz-border-strong);
+  --prompt-border-color: var(--hz-border-strong);
+  --menu-background: var(--hz-bg2);
+  --menu-border-color: var(--hz-border-strong);
+  --nav-item-color: var(--hz-dim);
+  --nav-item-color-hover: var(--hz-fg);
+  --nav-item-color-active: var(--hz-fg2);
+  --nav-item-background-hover: var(--hz-hover);
+  --nav-item-background-active: var(--hz-active);
+  --scrollbar-thumb-bg: var(--hz-bg3);
+  --scrollbar-active-thumb-bg: var(--hz-bg4);
+  --icon-color: var(--hz-dim);
+  --icon-color-hover: var(--hz-fg);
+  --icon-color-active: var(--hz-peach);
+  --icon-color-focused: var(--hz-fg2);
+
+  /* Text */
+  --text-normal: var(--hz-fg);
+  --text-muted: var(--hz-dim);
+  --text-faint: var(--hz-muted);
+  --text-error: var(--hz-coral);
+  --text-success: var(--hz-green);
+  --text-warning: var(--hz-yellow);
+  --text-selection: rgba(246, 191, 114, 0.18);
+  --text-highlight-bg: rgba(243, 220, 138, 0.22);
+  --text-highlight-bg-active: rgba(246, 191, 114, 0.35);
+
+  /* Headings: core white; H1 carries the accent like the design title */
+  --h1-color: var(--hz-fg2);
+  --h2-color: var(--hz-fg2);
+  --h3-color: var(--hz-fg2);
+  --h4-color: var(--hz-fg);
+  --h5-color: var(--hz-dim);
+  --h6-color: var(--hz-muted);
+  --inline-title-color: var(--hz-fg2);
+  --bold-color: var(--hz-fg2);
+  --italic-color: var(--hz-fg);
+
+  /* Links and tags */
+  --link-color: var(--hz-peach);
+  --link-color-hover: var(--hz-peach-hover);
+  --link-unresolved-color: var(--hz-peach);
+  --link-unresolved-opacity: 0.55;
+  --link-external-color: var(--hz-blue);
+  --link-external-color-hover: #c0d9f8;
+  --tag-color: var(--hz-lavender);
+  --tag-color-hover: var(--hz-lavender);
+  --tag-background: rgba(187, 167, 242, 0.12);
+  --tag-background-hover: rgba(187, 167, 242, 0.2);
+  --tag-border-color: transparent;
+
+  /* Blocks */
+  --blockquote-border-color: var(--hz-peach);
+  --blockquote-color: var(--hz-dim);
+  --hr-color: var(--hz-border);
+  --table-border-color: var(--hz-border);
+  --table-header-background: var(--hz-bg3);
+  --table-header-color: var(--hz-fg2);
+  --checkbox-color: var(--hz-peach);
+  --checkbox-color-hover: var(--hz-peach-hover);
+  --checkbox-border-color: var(--hz-bg5);
+  --checkbox-marker-color: #121212;
+  --checklist-done-color: var(--hz-muted);
+  --list-marker-color: var(--hz-bg5);
+  --list-marker-color-hover: var(--hz-dim);
+  --metadata-label-text-color: var(--hz-muted);
+  --metadata-input-text-color: var(--hz-fg);
+
+  /* Code: same roles as the design's editor mockup */
+  --code-background: var(--hz-bg3);
+  --code-normal: var(--hz-fg);
+  --code-comment: var(--hz-muted);
+  --code-keyword: var(--hz-pink);
+  --code-function: var(--hz-blue);
+  --code-string: var(--hz-green);
+  --code-value: var(--hz-lavender);
+  --code-property: var(--hz-fg);
+  --code-tag: var(--hz-pink);
+  --code-operator: var(--hz-teal);
+  --code-punctuation: var(--hz-dim);
+  --code-important: var(--hz-coral);
+
+  /* Graph view */
+  --graph-line: var(--hz-border-strong);
+  --graph-node: var(--hz-dim);
+  --graph-node-unresolved: var(--hz-bg5);
+  --graph-node-focused: var(--hz-peach);
+  --graph-node-tag: var(--hz-lavender);
+  --graph-node-attachment: var(--hz-teal);
+}
+
+/* Keep every panel solid (no see-through sidebars with translucency on) */
+.theme-dark .app-container,
+.theme-dark .workspace,
+.theme-dark .titlebar,
+.theme-dark .workspace-ribbon,
+.theme-dark .status-bar {
+  background-color: var(--hz-bg0);
+}
+.theme-dark .workspace-split.mod-left-split,
+.theme-dark .workspace-split.mod-right-split,
+.theme-dark .mod-left-split .workspace-leaf-content,
+.theme-dark .mod-right-split .workspace-leaf-content,
+.theme-dark .workspace-tabs .workspace-leaf {
+  background-color: var(--hz-bg2);
+}
+.theme-dark .workspace-tab-header-container {
+  background-color: var(--hz-bg0);
+}
+.theme-dark .workspace-split.mod-root .workspace-leaf-content,
+.theme-dark .markdown-reading-view,
+.theme-dark .markdown-source-view {
+  background-color: var(--hz-bg1);
+}
+
+/* Active tab gets the peach top line from the design's editor mockup */
+.theme-dark .mod-root .workspace-tab-header.is-active .workspace-tab-header-inner {
+  box-shadow: inset 0 2px 0 var(--hz-peach);
+}
+
+/* Subtle separators instead of heavy borders */
+.theme-dark .workspace-ribbon.mod-left,
+.theme-dark .workspace-split.mod-left-split {
+  border-right: 1px solid var(--hz-border);
+}
+.theme-dark .workspace-split.mod-right-split {
+  border-left: 1px solid var(--hz-border);
+}
+
+/* Current line in the editor */
+.theme-dark .cm-active.cm-line {
+  background-color: rgba(34, 33, 34, 0.6);
+}
+
+/* Comments in code are italic, as in the design */
+.theme-dark .cm-comment,
+.theme-dark .token.comment {
+  font-style: italic;
+}
+
+/* Cards and blocks */
+.theme-dark .callout,
+.theme-dark .bases-cards-item,
+.theme-dark .kanban-plugin__item {
+  background-color: var(--hz-bg3);
+  border-color: var(--hz-border);
+}

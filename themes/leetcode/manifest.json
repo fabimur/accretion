@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Accretion for LeetCode",
+  "version": "1.0",
+  "description": "Graphite blacks, warm whites and accretion peach on LeetCode (dark mode + Monaco editor).",
+  "permissions": [],
+  "host_permissions": ["https://leetcode.com/*", "https://*.leetcode.com/*", "https://leetcode.cn/*", "https://*.leetcode.cn/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/*", "https://leetcode.cn/*"],
+      "js": ["remap.js"],
+      "css": ["base.css"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://leetcode.com/*", "https://leetcode.cn/*"],
+      "js": ["monaco.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

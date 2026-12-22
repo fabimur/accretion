@@ -1,0 +1,116 @@
+{
+  "name": "Accretion",
+  "appearance": "dark",
+  "backgroundOpacity": 0.95,
+  "graphite": {
+    "void": {
+      "hex": "#0A0A0B",
+      "role": "Window chrome, status bars"
+    },
+    "background": {
+      "hex": "#0F0F10",
+      "role": "Terminal background"
+    },
+    "editor": {
+      "hex": "#121212",
+      "role": "Editor background, text on accents"
+    },
+    "panel": {
+      "hex": "#19191A",
+      "role": "Sidebars, active line"
+    },
+    "surface": {
+      "hex": "#222122",
+      "role": "Cards, inputs, popups"
+    },
+    "border": {
+      "hex": "#2D2C2D",
+      "role": "Borders, ANSI black"
+    },
+    "selection": {
+      "hex": "#3A393B",
+      "role": "Selection, strong borders"
+    },
+    "faint": {
+      "hex": "#555357",
+      "role": "Line numbers, disabled text"
+    },
+    "muted": {
+      "hex": "#86848A",
+      "role": "Comments"
+    },
+    "dim": {
+      "hex": "#A8A5AA",
+      "role": "Punctuation, secondary text"
+    },
+    "foreground": {
+      "hex": "#DBD7D2",
+      "role": "Text"
+    },
+    "bright": {
+      "hex": "#F3EEE7",
+      "role": "Headings, active text"
+    }
+  },
+  "accents": {
+    "peach": {
+      "hex": "#F6BF72",
+      "role": "UI accent: cursor, focus, active item"
+    },
+    "coral": {
+      "hex": "#EF796E",
+      "role": "Errors, deletions"
+    },
+    "yellow": {
+      "hex": "#F3DC8A",
+      "role": "Types, warnings, changes"
+    },
+    "green": {
+      "hex": "#A8DE9C",
+      "role": "Strings, additions"
+    },
+    "teal": {
+      "hex": "#90D9CD",
+      "role": "Operators, escapes, links to files"
+    },
+    "blue": {
+      "hex": "#9CC0F0",
+      "role": "Functions, directories"
+    },
+    "lavender": {
+      "hex": "#BBA7F2",
+      "role": "Numbers, constants"
+    },
+    "pink": {
+      "hex": "#F3A8C0",
+      "role": "Keywords, tags"
+    }
+  },
+  "ansi": {
+    "normal": {
+      "black": "#2D2C2D",
+      "red": "#EF796E",
+      "green": "#A8DE9C",
+      "yellow": "#F3DC8A",
+      "blue": "#9CC0F0",
+      "magenta": "#F3A8C0",
+      "cyan": "#90D9CD",
+      "white": "#DBD7D2"
+    },
+    "bright": {
+      "black": "#5E5C62",
+      "red": "#F59D94",
+      "green": "#C7EFBD",
+      "yellow": "#F9EAB4",
+      "blue": "#C0D9F8",
+      "magenta": "#F8C8D7",
+      "cyan": "#B8EBE2",
+      "white": "#F3EEE7"
+    }
+  },
+  "derived": {
+    "peach-hover": "#F9D49B",
+    "peach-pale": "#FBE4C0",
+    "abyss": "#070707"
+  }
+}

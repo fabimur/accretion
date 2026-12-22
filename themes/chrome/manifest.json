@@ -1,0 +1,117 @@
+{
+  "manifest_version": 3,
+  "name": "Accretion",
+  "version": "2.2",
+  "description": "Graphite blacks, warm whites and accretion peach. Matches the kitty/tmux Accretion theme.",
+  "theme": {
+    "colors": {
+      "frame": [
+        15,
+        15,
+        16
+      ],
+      "frame_inactive": [
+        10,
+        10,
+        11
+      ],
+      "frame_incognito": [
+        10,
+        10,
+        11
+      ],
+      "frame_incognito_inactive": [
+        10,
+        10,
+        11
+      ],
+      "background_tab": [
+        15,
+        15,
+        16
+      ],
+      "background_tab_inactive": [
+        10,
+        10,
+        11
+      ],
+      "toolbar": [
+        25,
+        25,
+        26
+      ],
+      "toolbar_text": [
+        219,
+        215,
+        210
+      ],
+      "toolbar_button_icon": [
+        168,
+        165,
+        170
+      ],
+      "tab_text": [
+        243,
+        238,
+        231
+      ],
+      "tab_background_text": [
+        134,
+        132,
+        138
+      ],
+      "tab_background_text_inactive": [
+        134,
+        132,
+        138
+      ],
+      "bookmark_text": [
+        219,
+        215,
+        210
+      ],
+      "omnibox_background": [
+        34,
+        33,
+        34
+      ],
+      "omnibox_text": [
+        219,
+        215,
+        210
+      ],
+      "ntp_background": [
+        10,
+        10,
+        11
+      ],
+      "ntp_text": [
+        219,
+        215,
+        210
+      ],
+      "ntp_link": [
+        246,
+        191,
+        114
+      ],
+      "ntp_header": [
+        246,
+        191,
+        114
+      ],
+      "button_background": [
+        45,
+        44,
+        45
+      ]
+    },
+    "tints": {
+      "buttons": [
+        -1,
+        -1,
+        -1
+      ]
+    }
+  }
+}

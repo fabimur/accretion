@@ -1,0 +1,9 @@
+diff --git a/config.ghostty b/config.ghostty
+--- a/config.ghostty
++++ b/config.ghostty
+@@ -1,4 +1,3 @@
+ font-family = JetBrainsMono Nerd Font
+-background = #000000
+-background-opacity = 1
++theme = accretion
+ cursor-style = bar

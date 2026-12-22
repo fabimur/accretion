@@ -1,0 +1,33 @@
+# Accretion for Ghostty
+# Blacks that melt into the void, warm whites like the disk core, and accretion
+# peach as the single UI accent.
+#
+# Install: copy to ~/.config/ghostty/themes/accretion, then set "theme = accretion".
+
+# Background and transparency. Anything set in your own config wins over the
+# theme, so "background-opacity = 1" there gives you a solid window.
+background = #0F0F10
+background-opacity = 0.95
+
+foreground = #DBD7D2
+selection-foreground = #F3EEE7
+selection-background = #3A393B
+cursor-color = #F6BF72
+cursor-text = #121212
+split-divider-color = #3A393B
+palette = 0=#2D2C2D
+palette = 8=#5E5C62
+palette = 1=#EF796E
+palette = 9=#F59D94
+palette = 2=#A8DE9C
+palette = 10=#C7EFBD
+palette = 3=#F3DC8A
+palette = 11=#F9EAB4
+palette = 4=#9CC0F0
+palette = 12=#C0D9F8
+palette = 5=#F3A8C0
+palette = 13=#F8C8D7
+palette = 6=#90D9CD
+palette = 14=#B8EBE2
+palette = 7=#DBD7D2
+palette = 15=#F3EEE7
